@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Manoj Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 5px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 14px;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #0077cc;
+    }
+
+    #about, #projects, #contact {
+      background: white;
+      margin: 20px 0;
+      border-radius: 5px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .project {
+      margin-bottom: 20px;
+    }
+
+    .project h3 {
+      margin-bottom: 5px;
+    }
+
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .contact-form button {
+      background: #0077cc;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .contact-form button:hover {
+      background: #005fa3;
+    }
+
+    footer {
+      text-align: center;
+      background: #333;
+      color: white;
+      padding: 15px;
+    }
+
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>G.Manoj Kumar</h1>
+    <p>Web Developer</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm a passionate data science student to be a data analyst ,data engineer.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class=" Smart Attendence System Using Face Recognition">
+      <h3> Smart Attendence System Using Face Recognition</h3>
+      <p>Built an automated attendence system using face recognition from live camera feed.Integrated OpenCV for real-time facial detection and recognition;stored attendance records in a local database.Improved accuracy and efficiency over traditional attendance systems.Built using technologies-Python,OpenCV,SQLite,tkinker/flask</p>
+    </div>
+
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <form class="contact-form" onsubmit="submitForm(event)">
+      <input type="text" placeholder="G.Manoj Kumar" required>
+      <input type="email" placeholder="23eg110c28@anurag.edu.in" required>
+      <textarea rows="5" placeholder="This is a demo form" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="status-message" style="text-align: center; color: green; margin-top: 10px;"></p>
+  </section>
+
+  <script>
+    function submitForm(event) {
+      event.preventDefault();
+      document.getElementById('status-message').textContent = "Message sent! (This is a demo form)";
+    }
+  </script>
+
+</body>
+</html>
